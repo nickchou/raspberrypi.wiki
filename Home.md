@@ -27,12 +27,11 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 1、RASPBIAN (官方系统)：
 > RASPBIAN STRETCH LITE：轻量级别约1G左右
 
-> RASPBIAN STRETCH WITH DESKTOP：桌面版约4G左右
+> RASPBIAN STRETCH WITH DESKTOP：桌面版约4G左右【推荐】
 
 2、NOOBS (次推荐)
 
 3、其他....(如要装显示器的话微雪有封装好显示器驱动包的镜像下载)
-
 
 Raspbian is the Foundation’s official supported Operating System. Download it here, or use NOOBS, our easy installer for Raspbian and more.
 
