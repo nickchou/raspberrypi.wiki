@@ -14,7 +14,7 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 
 > RS英国版（欧时电子）
 
-个人觉得版本你没太大区别，我买的是E14的版本
+个人觉得版本没太大区别，我买的是E14的版本
 
 购买渠道：淘宝/天猫/京东/E14官网 http://cn.element14.com  都可以无所谓，价格在￥239-299
 
@@ -36,4 +36,4 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 Raspbian is the Foundation’s official supported Operating System. Download it here, or use NOOBS, our easy installer for Raspbian and more.
 
 
-#####  树莓派raspbian系统用户为pi  ，密码默认为raspberry ；root 权限密码为raspberry
+#####  树莓派raspbian系统用户为pi和root默认密码都是raspberry
