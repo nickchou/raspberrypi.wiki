@@ -19,21 +19,3 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 购买渠道：淘宝/天猫/京东/E14官网 http://cn.element14.com  都可以无所谓，价格在￥239-299
 
 一定要买一个TF卡，默认不不带的，有的商家会直接把系统装在卡里省去自己装的麻烦
-
-### 三、系统安装
-系统下载：https://www.raspberrypi.org/downloads/ 
-可以选择的系统：
-
-1、RASPBIAN (官方系统)：
-> RASPBIAN STRETCH LITE：轻量级别约1G左右
-
-> RASPBIAN STRETCH WITH DESKTOP：桌面版约4G左右【推荐】
-
-2、NOOBS (次推荐)
-
-3、其他....(如要装显示器的话微雪有封装好显示器驱动包的镜像下载)
-
-Raspbian is the Foundation’s official supported Operating System. Download it here, or use NOOBS, our easy installer for Raspbian and more.
-
-
-#####  树莓派raspbian系统用户为pi和root默认密码都是raspberry
