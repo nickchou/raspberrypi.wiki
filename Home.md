@@ -11,6 +11,7 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 
 分2种版本  
 > Element 14（易络盟电子）   中文官网：     http://cn.element14.com/
+
 > RS英国版（欧时电子）
 
 个人觉得版本你没太大区别，我买的是E14的版本 
