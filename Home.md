@@ -10,10 +10,10 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 最新版本是：raspberry pi 3b+
 
 分2种版本  
-> Element 14（易络盟电子）   中文官网：http://cn.element14.com/
+> Element 14（易络盟电子）
 > RS英国版（欧时电子）
 
-个人觉得版本你没太大区别，我买的是E14的版本 
+个人觉得版本你没太大区别，我买的是E14的版本(官网 http://cn.element14.com/) 
 
 购买渠道：淘宝/天猫/京东/E14官网  都可以无所谓，价格在￥239-299
 
