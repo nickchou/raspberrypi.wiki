@@ -1,5 +1,4 @@
-![树莓派GPIO 40PIN 引脚图](http://images2015.cnblogs.com/blog/858860/201610/858860-20161027174630281-1120046495.png)![截图2](http://images2017.cnblogs.com/blog/83902/201708/83902-20170817235314100-1117067497.jpg)
-
+![树莓派GPIO 40PIN 引脚图](http://images2015.cnblogs.com/blog/858860/201610/858860-20161027174630281-1120046495.png)
 
 ``` java
  pi@raspberrypi:~ $ gpio readall
