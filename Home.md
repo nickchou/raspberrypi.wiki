@@ -14,9 +14,13 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 
 可以选择的系统：
 RASPBIAN(官方系统)：
+
    RASPBIAN STRETCH LITE：轻量级别约1G左右
+
    RASPBIAN STRETCH WITH DESKTOP：桌面版约4G左右
+
 NOOBS(次推荐)
+
 其他....(如要装显示器的话微雪有封装好显示器驱动包的镜像下载)
 
 
