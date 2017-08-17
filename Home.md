@@ -11,6 +11,7 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 
 分2种版本  
 > Element 14（易络盟电子）
+
 > RS英国版（欧时电子）
 
 个人觉得版本你没太大区别，我买的是E14的版本(官网 http://cn.element14.com/) 
@@ -24,6 +25,7 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 可以选择的系统：
 1、RASPBIAN (官方系统)：
 > RASPBIAN STRETCH LITE：轻量级别约1G左右
+
 > RASPBIAN STRETCH WITH DESKTOP：桌面版约4G左右
 
 2、NOOBS (次推荐)
