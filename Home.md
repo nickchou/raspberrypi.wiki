@@ -7,8 +7,8 @@ Raspberry Pi(中文名为“树莓派”,简写为RPi，(或者RasPi / RPI)  是
 官网 ：https://www.raspberrypi.org/
 ![](http://images2017.cnblogs.com/blog/83902/201708/83902-20170822221456933-1263170930.jpg)
 相关配置
-> Broadcom BCM2837芯片组，运行频率1.2GHz
-> 64位四核 ARM Cortex-A53
+> Broadcom BCM2837芯片组，运行频率1.2GHz 
+> 64位四核 ARM Cortex-A53  
 > 802.11 b/g/n 无线局域网
 > 蓝牙4.1（经典和低功耗）
 > 双核 Videocore IV 多媒体协处理器
