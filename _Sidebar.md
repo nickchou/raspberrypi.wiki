@@ -3,4 +3,4 @@
 * [3、远程访问](https://github.com/nickchou/raspberrypi/wiki/%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE)
 * [4、小车组装](https://github.com/nickchou/raspberrypi/wiki/%E5%B0%8F%E8%BD%A6%E7%BB%84%E8%A3%85)
 * [5、L298N](https://github.com/nickchou/raspberrypi/wiki/L298N)
-* [5、GPIO](https://github.com/nickchou/raspberrypi/wiki/GPIO)
+* [6、GPIO](https://github.com/nickchou/raspberrypi/wiki/GPIO)
