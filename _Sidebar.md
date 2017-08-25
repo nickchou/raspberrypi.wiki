@@ -5,3 +5,4 @@
 * [5、L298N](https://github.com/nickchou/raspberrypi/wiki/L298N)
 * [6、GPIO](https://github.com/nickchou/raspberrypi/wiki/GPIO)
 * [7、相关资料](https://github.com/nickchou/raspberrypi/wiki/%E7%9B%B8%E5%85%B3%E8%B5%84%E6%96%99)
+* [8、小车代码](https://github.com/nickchou/raspberrypi/wiki/%E5%B0%8F%E8%BD%A6%E4%BB%A3%E7%A0%81)
