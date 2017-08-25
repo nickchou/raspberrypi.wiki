@@ -1,1 +1,1 @@
-1111212    [www.baidu.com](www.baidu.com)
+测试链接 [https://github.com/nickchou/raspberrypi/wiki](https://github.com/nickchou/raspberrypi/wiki)
